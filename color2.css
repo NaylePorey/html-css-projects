@@ -1,0 +1,40 @@
+div {
+    width: 150px;
+    height: 150px;
+    margin: 15px;
+}
+
+.green {
+    font-size: 56px;
+    background-color: green;
+    color: white; 
+    text-align: center;
+}
+
+.blue {
+    font-size: 56px;
+    background-color: blue; 
+    color: white;           
+    text-align: center;
+}
+
+.red {
+    font-size: 56px;
+    background-color: red; 
+    color: white;           
+    text-align: center;
+}
+
+.purple {
+    font-size: 56px;
+    background-color: purple; 
+    color: white;            
+    text-align: center;
+}
+
+.orange {
+    font-size: 56px;
+    background-color: orange; 
+    color: white;            
+    text-align: center;
+}
